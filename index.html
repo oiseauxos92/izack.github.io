@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Izack Mahamouda – E-portfolio BTS SIO</title>
+<meta name="description" content="E-portfolio d'Izack Mahamouda, étudiant en 2e année de BTS SIO : profil, compétences, projets et veille technologique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--surface:#fff;--ink:#14233b;--muted:#51617a;--line:#d3dce8;--accent:#2547e8;--accent-ink:#fff;--term:#14233b;--term-ink:#d6e2ff;
+--f-head:"Bricolage Grotesque","Trebuchet MS",sans-serif;--f-body:"Source Sans 3","Segoe UI",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101826;--surface:#182336;--ink:#e8eefb;--muted:#9fb0cc;--line:#2a3a56;--accent:#7f9bff;--accent-ink:#101826;--term:#0a111d;--term-ink:#d6e2ff}}
+:root[data-theme="dark"]{--bg:#101826;--surface:#182336;--ink:#e8eefb;--muted:#9fb0cc;--line:#2a3a56;--accent:#7f9bff;--accent-ink:#101826;--term:#0a111d;--term-ink:#d6e2ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--f-body)}
+h1,h2,h3{font-family:var(--f-head);line-height:1.1;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4rem;flex-wrap:wrap}
+.brand{font:800 1.15rem var(--f-head);text-decoration:none;color:var(--ink)}
+.nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav ul a:hover{color:var(--accent)}
+.hero{padding:4.5rem 0 3.5rem}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800;letter-spacing:-.03em}
+.hero p.lead{font-size:1.25rem;color:var(--muted);max-width:34rem;margin:1.2rem 0 1.8rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.alt{color:var(--accent)}
+.term{background:var(--term);color:var(--term-ink);border-radius:.75rem;padding:1.2rem 1.3rem;font:.95rem/1.7 ui-monospace,Consolas,monospace;box-shadow:0 18px 40px -18px rgba(20,35,59,.5)}
+.term .dots{display:flex;gap:.4rem;margin-bottom:.8rem}
+.term .dots i{width:.7rem;height:.7rem;border-radius:50%;background:#5b6b88}
+.term b{color:#8fb0ff;font-weight:600}
+.term .ok{color:#7be0a4}
+section.s{padding:3.5rem 0;border-top:1px solid var(--line)}
+section.s h2{font-size:clamp(1.8rem,4vw,2.4rem);margin-bottom:.6rem}
+section.s>.wrap>p.intro{color:var(--muted);max-width:40rem;margin:0 0 2rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:.7rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+.facts span{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.4rem}
+.card h3{font-size:1.25rem;margin-bottom:.5rem}
+.card p{margin:.4rem 0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem;padding:0;list-style:none}
+.tags li{font-size:.88rem;font-weight:600;padding:.15rem .6rem;border-radius:2rem;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.proj{display:grid;grid-template-columns:9rem 1fr;gap:1.4rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.proj time{font:700 1rem var(--f-head);color:var(--accent)}
+.proj h3{font-size:1.4rem;margin-bottom:.4rem}
+.proj p{margin:.3rem 0;color:var(--muted)}
+.veille .card a{font-weight:600}
+.note{font-size:.95rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:.9rem;margin-top:1.5rem}
+.q{border:0;padding:0;margin:0 0 1rem}.q legend{font-weight:600;padding:0;margin-bottom:.3rem}.q label{display:block;color:var(--muted);padding:.1rem 0}
+footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:760px){.hero .wrap,.about{grid-template-columns:1fr}.proj{grid-template-columns:1fr;gap:.3rem}.hero{padding-top:2.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#accueil">Izack Mahamouda</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#e5">Épreuve E5</a></li>
+        <li><a href="#ressources">Ressources</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="accueil">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Izack<br>Mahamouda</h1>
+        <p class="lead">Étudiant en 2<sup>e</sup> année de BTS Services Informatiques aux Organisations (option SISR). Je conçois des architectures réseau, administre des systèmes Linux, traite des incidents via GLPI et suis les nouvelles vulnérabilités (CVE).</p>
+        <div class="btns">
+          <a class="btn main" href="#realisations">Voir mes réalisations</a>
+          <a class="btn alt" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <div class="term" aria-hidden="true">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div><b>$</b> whoami</div>
+        <div>izack, BTS SIO 2<sup>e</sup> année</div>
+        <div><b>$</b> ls realisations/</div>
+        <div class="ok">GSB-A_Net  Infra-Linux  GLPI-361</div>
+        <div><b>$</b> cat veille.txt</div>
+        <div class="ok">CVE, cybersécurité, réseaux</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="profil">
+    <div class="wrap">
+      <h2>Profil</h2>
+      <div class="about">
+        <div>
+          <p>Je m'appelle Izack Mahamouda. Je prépare le BTS SIO pour apprendre à faire fonctionner et à sécuriser les systèmes d'information d'une organisation. Mes réalisations s'appuient sur le cas fictif GSB, où j'ai conçu un plan d'adressage IP, un schéma réseau et des infrastructures pour les sites International et Région.</p>
+          <div class="btns" style="margin-top:1.2rem">
+            <a class="btn main" href="assets/cv-izack.pdf">Télécharger mon CV</a>
+            <a class="btn alt" href="assets/candidature-stage.pdf">Lettre de motivation (stage)</a>
+          </div>
+        </div>
+        <ul class="facts">
+          <li><span>Formation</span> BTS SIO, option SISR</li>
+          <li><span>Année</span> 2<sup>e</sup> année</li>
+          <li><span>Établissement</span> [Nom de l'établissement]</li>
+          <li><span>Langues</span> Français, [Anglais : niveau]</li>
+          <li><span>Mobilité</span> [Île-de-France]</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="competences">
+    <div class="wrap">
+      <h2>Compétences</h2>
+      <p class="intro">Classées selon les blocs du référentiel BTS SIO, avec mes certifications.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Bloc 1 : Support et mise à disposition de services</h3>
+          <p>Gérer le patrimoine informatique, répondre aux incidents et demandes, développer ma présence en ligne, mettre à disposition des services et travailler en mode projet.</p>
+          <ul class="tags"><li>GLPI</li><li>Adressage IP</li><li>Gestion d'incidents</li><li>Mode projet</li></ul>
+        </article>
+        <article class="card">
+          <h3>Bloc 2 : Administration des systèmes et réseaux</h3>
+          <p>Concevoir, installer et administrer des infrastructures, dans le cadre des projets GSB-International et GSB-Région.</p>
+          <ul class="tags"><li>Réseaux</li><li>Linux</li><li>Schéma logique</li></ul>
+        </article>
+        <article class="card">
+          <h3>Certifications</h3>
+          <p>Deux parcours suivis avec Cisco Networking Academy :</p>
+          <ul class="tags"><li>Cisco : Introduction aux réseaux</li><li>Cisco : Introduction à la cybersécurité</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="realisations">
+    <div class="wrap">
+      <h2>Réalisations</h2>
+      <p class="intro">Projets menés pendant la formation et en mission professionnelle.</p>
+      <article class="proj">
+        <time>Bloc 1</time>
+        <div>
+          <h3>Réseau GSB A_Net : adressage IP et schéma logique</h3>
+          <p>Définition du plan d'adressage IP et dessin du schéma logique du réseau GSB A_Net.</p>
+          <ul class="tags"><li>Adressage IP</li><li>Schéma logique</li><li>Réseau</li></ul>
+          <p><a href="assets/schema-logique-gsb-anet.png">Voir le schéma logique</a></p>
+        </div>
+      </article>
+      <article class="proj">
+        <time>Mission SIO</time>
+        <div>
+          <h3>Infrastructure Linux</h3>
+          <p>Mission d'atelier de professionnalisation consacrée à la mise en place d'une infrastructure sous Linux. [Complète : services installés, distribution, résultat.]</p>
+          <ul class="tags"><li>Linux</li><li>Administration système</li></ul>
+        </div>
+      </article>
+      <article class="proj">
+        <time>Bloc 2</time>
+        <div>
+          <h3>GSB-International et GSB-Région</h3>
+          <p>Deux projets d'infrastructure pour les sites International et Région de GSB. [Complète : objectifs, outils, ta part du travail.]</p>
+          <ul class="tags"><li>Infrastructure</li><li>Réseaux</li><li>Systèmes</li></ul>
+        </div>
+      </article>
+      <article class="proj">
+        <time>Mission SIO</time>
+        <div>
+          <h3>Création de cet e-portfolio</h3>
+          <p>Hébergement, nom de domaine, installation de WordPress, thème, extensions, menus, puis insertion des PDF. J'ai documenté les étapes dans un tutoriel personnel, puis refait le site en HTML pour le publier sur GitHub Pages.</p>
+          <ul class="tags"><li>WordPress</li><li>HTML / CSS</li><li>GitHub Pages</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="s veille" id="veille">
+    <div class="wrap">
+      <h2>Veille technologique</h2>
+      <p class="intro">Je suis les vulnérabilités publiées (CVE) et l'actualité de la cybersécurité.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Thème</h3>
+          <p>Vulnérabilités CVE : identifier, évaluer la gravité et appliquer les correctifs. [Précise le thème exact de ta veille.]</p>
+        </article>
+        <article class="card">
+          <h3>Sources et outils</h3>
+          <p>[ex. cve.org, CERT-FR, ANSSI, Feedly, Google Alertes]</p>
+        </article>
+        <article class="card">
+          <h3>Dernières CVE étudiées</h3>
+          <p>[CVE-XXXX-XXXXX : une phrase de résumé et le lien vers la source.]</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="e5">
+    <div class="wrap">
+      <h2>Épreuve E5</h2>
+      <p class="intro">Les documents de ma préparation à l'épreuve E5.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Tableau de synthèse</h3>
+          <p>Récapitulatif de mes réalisations pour l'épreuve E5, session 2027.</p>
+          <p><a href="assets/tableau-synthese-e5.pdf">Ouvrir le PDF</a></p>
+        </article>
+        <article class="card">
+          <h3>Rapport de stage, 1<sup>re</sup> année</h3>
+          <p>Compte rendu de mon premier stage. [Entreprise et missions principales.]</p>
+          <p><a href="assets/rapport-stage-1.pdf">Ouvrir le PDF</a></p>
+        </article>
+        <article class="card">
+          <h3>Fiche de restitution : ticket GLPI #361</h3>
+          <p>Traitement complet d'un incident dans GLPI, de la demande à la résolution.</p>
+          <p><a href="assets/ticket-glpi-361.pdf">Ouvrir le PDF</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="ressources">
+    <div class="wrap">
+      <h2>Ressources</h2>
+      <p class="intro">Mon glossaire informatique et mon tutoriel de création d'e-portfolio.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Glossaire</h3>
+          <dl style="margin:0">
+            <dt><strong>API</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Interface de programmation d'applications.</dd>
+            <dt><strong>Cloud computing</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Utilisation de services et de ressources informatiques à distance sur Internet.</dd>
+            <dt><strong>DNS</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Système de noms de domaine qui traduit les noms de sites en adresses IP.</dd>
+            <dt><strong>Firewall</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Dispositif de sécurité réseau qui protège contre les intrusions.</dd>
+            <dt><strong>Hacker</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Personne qui s'introduit illégalement dans des systèmes informatiques.</dd>
+            <dt><strong>Phishing</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Technique pour tromper les utilisateurs et voler leurs informations sensibles.</dd>
+            <dt><strong>SQL</strong></dt><dd style="margin:0 0 .5rem;color:var(--muted)">Langage pour interagir avec les bases de données relationnelles.</dd>
+            <dt><strong>Token</strong></dt><dd style="margin:0;color:var(--muted)">[Ajoute ta définition.]</dd>
+          </dl>
+        </article>
+        <article class="card">
+          <h3>Tutoriel : créer son e-portfolio sur WordPress</h3>
+          <p>Choisir un hébergement et un nom de domaine, installer WordPress, puis choisir un thème et des extensions.</p>
+          <p>Créer la page Profil et ses sous-pages CV et Lettre de motivation (Pages > Ajouter une page).</p>
+          <p>Construire le menu dans Apparence > Menus, ordonner les pages en branches et sous-branches, puis insérer les PDF.</p>
+          <p>Tester sur plusieurs appareils, mettre en ligne et maintenir à jour.</p>
+        </article>
+        <article class="card" id="quiz">
+          <h3>Quiz informatique</h3>
+          <div id="qz"></div>
+          <button class="btn main" id="qzbtn" type="button" style="margin-top:1rem;font:inherit;cursor:pointer">Soumettre</button>
+          <p id="qzres" role="status"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="s" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="intro">Une question, une opportunité de stage ou d'alternance ? Écris-moi.</p>
+      <div class="btns">
+        <a class="btn main" href="mailto:[ton.email@exemple.fr]">[ton.email@exemple.fr]</a>
+        <a class="btn alt" href="https://www.linkedin.com/in/[ton-profil]">LinkedIn</a>
+        <a class="btn alt" href="https://github.com/[ton-pseudo]">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Izack Mahamouda</span>
+    <span>E-portfolio BTS SIO · session 2027</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+var Q=[["Quel est le rôle d’un ordinateur ?",["Jouer à des jeux","Calculer des données","Regarder des vidéos"],1],
+["Quel est un exemple de système d’exploitation ?",["Windows","Chrome","Facebook"],0],
+["Que signifie « Internet » ?",["Un réseau social","Un réseau mondial de communication","Une application de messagerie"],1]];
+var box=document.getElementById("qz");
+Q.forEach(function(q,i){var f=document.createElement("fieldset");f.className="q";
+f.innerHTML="<legend>"+q[0]+"</legend>"+q[1].map(function(o,j){return '<label><input type="radio" name="q'+i+'" value="'+j+'"> '+o+"</label>"}).join("");box.appendChild(f)});
+document.getElementById("qzbtn").addEventListener("click",function(){
+var n=0,rep=0;Q.forEach(function(q,i){var c=document.querySelector('input[name="q'+i+'"]:checked');if(c){rep++;if(+c.value===q[2])n++}});
+document.getElementById("qzres").textContent=rep<Q.length?"Réponds aux "+Q.length+" questions avant de soumettre.":"Résultat : "+n+" / "+Q.length+" bonne"+(n>1?"s":"")+" réponse"+(n>1?"s":"")+".";
+});
+})();
+</script>
+</body>
+</html>
